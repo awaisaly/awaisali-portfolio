@@ -49,10 +49,6 @@ export function GET() {
     '- Mini Coding Agent — https://github.com/awaisaly/mini-coding-agent',
     '- lumidot contribution (x×y dot-grid support) — https://github.com/awaisaly/lumidot',
     '',
-    '## Preferred roles',
-    '- Senior Full Stack Developer / Senior Software Engineer / GenAI Developer',
-    '- Remote-first / distributed teams',
-    '',
   ].join('\n');
 
   return new Response(text, {

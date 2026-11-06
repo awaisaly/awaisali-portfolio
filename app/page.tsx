@@ -738,8 +738,8 @@ export default function Home() {
         <footer className='reveal mt-28'>
           <h2 className='font-serif text-[32px] leading-tight'>Have something in mind?</h2>
           <p className='mt-3 max-w-md text-[15px] leading-7 text-muted'>
-            I&apos;m open to full-stack and GenAI roles, remote or hybrid. Email is the fastest way to
-            reach me.
+            Lighting systems by day, a canvas that has to cite its sources after. Email is the
+            fastest way to reach me.
           </p>
           <ConnectLinks />
           <div className='mt-14 flex flex-wrap items-center justify-between gap-3 text-[13px] text-subtle'>

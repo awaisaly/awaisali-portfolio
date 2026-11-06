@@ -27,7 +27,6 @@ const facts = [
   { label: 'Based in', value: profile.location },
   { label: 'Languages', value: 'English, Urdu, Saraiki (native)' },
   { label: 'Studied', value: 'Bahria University, Islamabad' },
-  { label: 'Open to', value: 'Senior full-stack and GenAI roles, remote or hybrid' },
 ];
 
 const connect: { label: string; detail: string; href: string; icon: ReactNode }[] = [
@@ -154,8 +153,8 @@ export default function AboutPage() {
               other loads only the agent skills a prompt actually needs.
             </p>
             <p className='text-muted'>
-              I like owning a feature from the first screen through the data it writes. I&apos;m
-              open to senior full-stack and GenAI roles, remote or hybrid.
+              I like owning a feature from the first screen through the data it writes. The good
+              ones are the ones a person comes back to.
             </p>
           </div>
 

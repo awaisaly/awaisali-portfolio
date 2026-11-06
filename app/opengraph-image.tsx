@@ -94,7 +94,7 @@ export default async function OpenGraphImage() {
       </div>
 
       <div style={{ fontSize: 18, opacity: 0.85 }}>
-        Islamabad, Pakistan • Open to remote opportunities
+        Islamabad, Pakistan
       </div>
     </div>,
     { ...size }

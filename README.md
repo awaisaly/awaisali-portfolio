@@ -1,11 +1,11 @@
 # Awais Ali — Portfolio
 
-Software Engineer & GenAI Developer (Remote-first) with 10+ years of experience building scalable, user-centric web applications with React, TypeScript, and modern frontend architecture.
+Software Engineer & GenAI Developer with 10+ years of experience building scalable, user-centric web applications with React, TypeScript, and modern frontend architecture.
 
 ## 🔗 Links
 
 - 🌐 **Portfolio**: [awaisali.net](https://awaisali.net)
-- 📍 **Location**: Islamabad, Pakistan (Open to Remote Opportunities)
+- 📍 **Location**: Islamabad, Pakistan
 - ✉️ **Email**: [awaisaly93@gmail.com](mailto:awaisaly93@gmail.com)
 - 📞 **Phone**: [+92 332 061 7887](tel:+923320617887)
 - <img src="./public/icons/linkedin.svg" width="16" height="16" alt="LinkedIn" /> **LinkedIn**: [linkedin.com/in/awaisaly](https://www.linkedin.com/in/awaisaly)

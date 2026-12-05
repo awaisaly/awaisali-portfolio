@@ -4,7 +4,11 @@ import type { CSSProperties } from 'react';
 
 type TerminalLine =
   | { kind: 'command'; text: string }
-  | { kind: 'output'; text: string; tone?: 'muted' | 'error' | 'ok' | 'accent' | 'heading' };
+  | {
+      kind: 'output';
+      text: string;
+      tone?: 'muted' | 'error' | 'ok' | 'accent' | 'heading';
+    };
 
 const toneClass = {
   muted: 'text-white/45',
@@ -19,7 +23,9 @@ const CHAR_MS = 45;
 const LINE_GAP = 320;
 
 function duration(line: TerminalLine) {
-  return line.kind === 'command' ? line.text.length * CHAR_MS + LINE_GAP : LINE_GAP;
+  return line.kind === 'command'
+    ? line.text.length * CHAR_MS + LINE_GAP
+    : LINE_GAP;
 }
 
 export function TerminalPreview({
@@ -56,7 +62,12 @@ export function TerminalPreview({
                 <span className='mr-2 text-emerald-300'>$</span>
                 <span
                   className='term-type'
-                  style={{ '--chars': line.text.length, '--delay': `${delay}ms` } as CSSProperties}
+                  style={
+                    {
+                      '--chars': line.text.length,
+                      '--delay': `${delay}ms`,
+                    } as CSSProperties
+                  }
                 >
                   {line.text}
                 </span>
@@ -129,7 +140,10 @@ export function KnowvioPreview() {
           className='pop-in absolute bottom-3 right-3 w-[68%] max-w-[260px] @[480px]:w-[52%] rounded-xl bg-[#131318]/95 p-3 text-[11px] leading-[1.55] text-white/85 shadow-2xl ring-1 ring-white/10'
           style={delayStyle(600)}
         >
-          <p className='term-line flex items-center gap-1.5 text-white/50' style={delayStyle(900)}>
+          <p
+            className='term-line flex items-center gap-1.5 text-white/50'
+            style={delayStyle(900)}
+          >
             <Sparkles className='h-3 w-3 text-indigo-300' aria-hidden='true' />
             What brought churn down in Q3?
           </p>
@@ -163,6 +177,50 @@ export function KnowvioPreview() {
   );
 }
 
+const klymbooGroups = [
+  { glyph: '1 2 3', name: 'Counting', color: '#fb7185' },
+  { glyph: '▲ ●', name: 'Match', color: '#a78bfa' },
+  { glyph: '◉', name: 'Color', color: '#fbbf24' },
+  { glyph: 'Aa', name: 'ABC', color: '#38bdf8' },
+  { glyph: 'ا ب', name: 'Urdu', color: '#34d399' },
+];
+
+export function KlymbooPreview() {
+  return (
+    <div className='@container flex h-full flex-col items-center justify-center gap-6 bg-[radial-gradient(circle_at_50%_30%,#2a1633_0%,#0c0c10_70%)] px-5'>
+      <div className='text-center'>
+        <p className='font-serif text-[26px] leading-none text-white/90'>
+          Hi, Boo!
+        </p>
+        <p className='mt-2 font-mono text-[10px] tracking-wider text-white/40'>
+          pick a game
+        </p>
+      </div>
+
+      <div className='flex flex-wrap items-start justify-center gap-x-3 gap-y-4 @[420px]:gap-x-4'>
+        {klymbooGroups.map(({ glyph, name, color }, i) => (
+          <div key={name} className='flex flex-col items-center gap-2'>
+            <span
+              className='dot-wave grid h-12 w-12 place-items-center rounded-2xl text-[13px] font-semibold text-white shadow-lg ring-1 ring-white/20 @[420px]:h-14 @[420px]:w-14 @[420px]:text-[15px]'
+              style={
+                {
+                  background: color,
+                  '--delay': `${i * 160}ms`,
+                } as CSSProperties
+              }
+            >
+              {glyph}
+            </span>
+            <span className='font-mono text-[10px] tracking-wider text-white/50'>
+              {name}
+            </span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 const ROWS = 5;
 const COLS = 9;
 const dotColors = ['#8b5cf6', '#6366f1', '#22d3ee', '#34d399', '#fbbf24'];
@@ -176,7 +234,9 @@ export function DotGridPreview() {
             <span key={i} className='h-2 w-2 rounded-full bg-white/25' />
           ))}
         </div>
-        <span className='font-mono text-[10px] tracking-wider text-white/40'>3 × 3</span>
+        <span className='font-mono text-[10px] tracking-wider text-white/40'>
+          3 × 3
+        </span>
       </div>
 
       <span className='font-mono text-white/30'>→</span>
